@@ -50,8 +50,8 @@ The book differs from other textbooks in two respects:
   applied to the columns of the matrix. The same procedure computes
   the inverse of a matrix and solves systems of equations.
 
-The book grew out of the course [[https://www.ucm.es/fundamentos-analisis-economico2/1%C2%BA-geco-matematicas-ii][Mathematics II]] of the [[https://www.ucm.es/estudios/grado-economia][Degree in
-Economics]] at the [[https://economicasyempresariales.ucm.es][Faculty of Economics and Business]] of the [[https://www.ucm.es/][UCM]].
+The book grew out of the course [[https://www.ucm.es/fundamentos-analisis-economico2/1%C2%BA-geco-matematicas-ii][Mathematics II]] of the [[https://www.ucm.es/estudios/grado-economia][Bachelor's
+Degree in Economics]] at the [[https://economicasyempresariales.ucm.es][Faculty of Economics & Business]] of the [[https://www.ucm.es/][UCM]].
 
 * Material that accompanies the book
 :PROPERTIES:
@@ -74,6 +74,8 @@ Economics]] at the [[https://economicasyempresariales.ucm.es][Faculty of Economi
   notation and its implementation in Python (English edition, Lectures
   1 to 10). https://mbujosab.github.io/CursoDeAlgebraLineal/index-en.html
   (self-published).
+
+  ([[file:./citation/citation-en.bib][.bib]], [[file:./citation/citation-en.apa][.apa]])
 
 * Contact
 :PROPERTIES:
