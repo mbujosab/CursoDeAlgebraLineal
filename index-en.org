@@ -1,0 +1,95 @@
+#+title:  A Course in Linear Algebra
+#+subtitle: with associative notation and its implementation in Python
+#+author: Marcos Bujosa
+#+email:  mbujosab@ucm.es
+#+LANGUAGE: en
+#+HTML_DOCTYPE: html5
+#+OPTIONS: toc:nil num:nil html-postamble:auto html-style:nil timestamp:nil html5-fancy:t
+
+# Página inglesa de la web del libro. Sale de README.org (apartado «Curso de Álgebra Lineal»).
+# Hoja común de las webs de Álgebra Lineal (única copia en mbujosab.github.io)
+#+HTML_HEAD: <link rel="stylesheet" href="https://mbujosab.github.io/css/algebra-lineal.css">
+
+#+BEGIN_EXPORT html
+<nav class="blocknav" aria-label="Linear Algebra sites">
+  <div class="container">
+    <a href="https://mbujosab.github.io/CursoDeAlgebraLineal/index-en.html" aria-current="page">Book</a>
+    <a href="https://mbujosab.github.io/MatematicasII/#en">Class material</a>
+    <a href="https://mbujosab.github.io/nacal-Jupyter-Notebooks/">Notebooks</a>
+    <a href="https://mbujosab.github.io/VideosMates2/">Videos</a>
+    <a href="https://mbujosab.github.io/nacallib/">NAcAL</a>
+    <a href="https://mbujosab.github.io/nacal-latex-package/">LaTeX package</a>
+    <a href="https://mbujosab.github.io/">Marcos Bujosa</a>
+  </div>
+</nav>
+#+END_EXPORT
+
+[[file:./index.html][Versión en español]]
+
+[[file:./libro-en.pdf][*Download the book (PDF)*]]. The date of the version is on the second
+page of the PDF.
+
+This English edition contains Lectures 1 to 10. The complete book is
+available in Spanish: [[file:./libro.pdf][download the Spanish edition (PDF)]].
+
+This book is written for students who take Linear Algebra for the
+first time. It requires no previous knowledge of the subject. All the
+results are proved from the properties of the real and complex
+numbers.
+
+The book differs from other textbooks in two respects:
+
+- *The notation.* It distinguishes numbers, vectors, and matrices, and
+  it is designed so that you can operate with the symbols. The
+  operations with numbers are deduced by operating with the symbols of
+  the vectors and of the matrices. The notation is implemented in the
+  [[https://mbujosab.github.io/nacallib/][NAcAL]] module for Python: the expressions of the book are written
+  almost the same way on the computer.
+- *The procedures.* The elimination method and the elementary
+  operations are the main tools of the course, and elimination is
+  applied to the columns of the matrix. The same procedure computes
+  the inverse of a matrix and solves systems of equations.
+
+The book grew out of the course [[https://www.ucm.es/fundamentos-analisis-economico2/1%C2%BA-geco-matematicas-ii][Mathematics II]] of the [[https://www.ucm.es/estudios/grado-economia][Degree in
+Economics]] at the [[https://economicasyempresariales.ucm.es][Faculty of Economics and Business]] of the [[https://www.ucm.es/][UCM]].
+
+* Material that accompanies the book
+:PROPERTIES:
+:CUSTOM_ID: material
+:END:
+
+- [[https://www.youtube.com/playlist?list=PLA94O6zqDj0UbMOTqUOucVNpy3BGCgZ0Y][Videos on YouTube]] with the lectures of the course.
+- Jupyter [[https://mbujosab.github.io/nacal-Jupyter-Notebooks/][Notebooks]] for each lecture. They can be run in the
+  browser, without installing anything: [[https://mybinder.org/v2/gh/mbujosab/nacal-jupyter-notebooks/master][https://mybinder.org/badge_logo.svg]].
+- The [[https://mbujosab.github.io/nacallib/][NAcAL]] module for Python. It is installed with =pip install nacal= ([[https://pypi.org/project/nacal/][PyPI]]).
+- [[https://mbujosab.github.io/nacal-latex-package/][$\LaTeX{}$ package]] for writing with the notation of the book.
+- [[https://mbujosab.github.io/MatematicasII/#en-slides][Slides]] and [[https://mbujosab.github.io/MatematicasII/][other material]] used in my Linear Algebra classes.
+
+* How to cite the book
+:PROPERTIES:
+:CUSTOM_ID: how-to-cite
+:END:
+
+- Bujosa, M. (2026). A Course in Linear Algebra with associative
+  notation and its implementation in Python (English edition, Lectures
+  1 to 10). https://mbujosab.github.io/CursoDeAlgebraLineal/index-en.html
+  (self-published).
+
+* Contact
+:PROPERTIES:
+:CUSTOM_ID: contact
+:END:
+
+/If you find errors, have suggestions, or like the book, please let me
+know. I will be very grateful./
+
+You can write to me from [[https://www.ucm.es/fundamentos-analisis-economico2/marcos-bujosa][my page at the UCM]] or open an issue in the
+[[https://github.com/mbujosab/CursoDeAlgebraLineal/issues][repository of the book]]. My other repositories are on [[https://github.com/mbujosab][GitHub]].
+
+* License
+:PROPERTIES:
+:CUSTOM_ID: license
+:END:
+
+The book is distributed under the [[http://creativecommons.org/licenses/by-sa/4.0/][Creative Commons
+Attribution-ShareAlike 4.0 International]] license.

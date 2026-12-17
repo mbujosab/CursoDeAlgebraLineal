@@ -5,6 +5,8 @@
 [[file:./libro.pdf][*Descargar el libro (PDF)*]]. La fecha de la versión figura en la segunda
 página del PDF.
 
+Las lecciones 1 a 10 están también en inglés: [[file:./index-en.html][English edition]].
+
 Este libro está escrito para estudiantes que cursan Álgebra Lineal por
 primera vez. No requiere conocimientos previos de la materia. Todos
 los resultados están demostrados a partir de las propiedades de los
